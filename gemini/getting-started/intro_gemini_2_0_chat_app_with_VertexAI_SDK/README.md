@@ -19,10 +19,10 @@ pip3 install -r requirements.txt
 ```
 
 ### Enable the Vertex AI API
-To use the Vertex AI SDK and interact with the Gemini model, you need to ensure the Vertex AI API is enabled in your Google Cloud project.
+To use the Vertex AI SDK and interact with the Gemini model, you need to ensure the **Vertex AI API** is enabled in your Google Cloud project.
 
-1. In the Google Cloud Console, search for "Vertex AI API" in the search bar and select **Vertex AI API** from the results.
-    ![shows "Vertex AI API" in the search bar and the search results](img/vertex-ai-api-search.png)
+1. In the Google Cloud Console, search for **Vertex AI API** in the search bar and select **Vertex AI API** from the results.
+    ![shows Vertex AI API in the search bar and the search results](img/vertex-ai-api-search.png)
 2. If the API is not enabled, click the **Enable** button.
     ![screenshot of the Enable Vertex AI API screen](img/vertex-ai-api-enable.png)
 ## Launching the webapp
@@ -50,7 +50,7 @@ However, the more **explicit and fundamental way to structure input involves usi
 user_message_parts = [types.Part.from_text(text=prompt)]
 contents = [
     types.Content(
-        role="user", # Indicates the content is from the user
+        role='user', # Indicates the content is from the user
         parts=user_message_parts, # A list, allowing multiple types of content
     ),
 ]
